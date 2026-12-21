@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: thadam-api
+    env: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: ENABLE_LIVE_WEATHER
+        value: "true"
+      - key: CORS_ORIGINS
+        value: https://thadam-glacier-intelligence.vercel.app
+      - key: THADAM_AUTH_SECRET
+        generateValue: true
