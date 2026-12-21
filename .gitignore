@@ -12,6 +12,7 @@ dist/
 frontend/dist/
 build/
 .vite/
+*.tsbuildinfo
 
 # Environment variables & secrets (NEVER commit)
 .env

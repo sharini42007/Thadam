@@ -19,7 +19,7 @@ export const Topbar: React.FC<TopbarProps> = ({ onOpenMobileMenu }) => {
   });
 
   return (
-    <header className="sticky top-0 z-30 flex h-16 items-center justify-between gap-3 border-b border-sky-300/15 bg-[#071B2C]/90 px-4 backdrop-blur-md lg:px-6">
+    <header className="sticky top-0 z-40 flex h-16 items-center justify-between gap-3 border-b border-sky-300/15 bg-[#071B2C]/92 px-4 backdrop-blur-md lg:px-6">
       <div className="flex flex-1 items-center gap-3">
         <button
           onClick={onOpenMobileMenu}

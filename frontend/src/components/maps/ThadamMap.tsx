@@ -68,9 +68,9 @@ export const ThadamMap: React.FC<ThadamMapProps> = ({
       scrollWheelZoom: true,
     });
     const baseTiles = L.tileLayer(
-      'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+      'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
       {
-        attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+        attribution: 'Tiles &copy; Esri &mdash; Source: Esri, USGS, NOAA, OpenStreetMap contributors',
         maxZoom: 18,
       }
     ).addTo(map);
@@ -94,10 +94,10 @@ export const ThadamMap: React.FC<ThadamMapProps> = ({
     }
     const url = layers.terrainTiles
       ? 'https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png'
-      : 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png';
+      : 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}';
     const attribution = layers.terrainTiles
       ? 'Map data: &copy; OpenStreetMap, SRTM | Style: &copy; OpenTopoMap'
-      : '&copy; OpenStreetMap contributors &copy; CARTO';
+      : 'Tiles &copy; Esri &mdash; Source: Esri, USGS, NOAA, OpenStreetMap contributors';
     tileRef.current = L.tileLayer(url, { attribution, maxZoom: 17 }).addTo(map);
   }, [layers.terrainTiles]);
 
@@ -280,7 +280,7 @@ export const ThadamMap: React.FC<ThadamMapProps> = ({
   }, [glaciers, lakes, settlements, infrastructure, routes, selectedRouteId, layers, onSelectLake, onSelectGlacier, onSelectSettlement]);
 
   return (
-    <div className={`relative w-full overflow-hidden rounded-2xl border border-sky-300/20 ${heightClass}`}>
+    <div className={`relative isolate z-0 w-full overflow-hidden rounded-2xl border border-sky-300/20 ${heightClass}`}>
       <div ref={containerRef} className="h-full w-full" />
       <div className="pointer-events-none absolute bottom-2 left-2 z-[400] flex flex-wrap items-center gap-2 rounded-lg border border-sky-300/20 bg-[#071B2C]/85 px-2.5 py-1 text-[10px] text-[#A7B8C8] backdrop-blur">
         <span className="flex items-center gap-1"><i className="h-2 w-2 rounded-full bg-[#67E8F9]" /> Glacier</span>

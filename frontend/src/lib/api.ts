@@ -138,7 +138,29 @@ export const api = {
   },
 
   async getLakeWeather(id: number): Promise<LiveWeatherResponse> {
-    return request(`/api/lakes/${id}/weather`);
+    try {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 5000);
+      try {
+        return await request(`/api/lakes/${id}/weather`, { signal: controller.signal });
+      } finally {
+        clearTimeout(timer);
+      }
+    } catch {
+      const lake = DEMO_LAKES.find((l) => l.id === id) || DEMO_LAKES[0];
+      return {
+        lake_id: id,
+        lake_name: lake.name,
+        is_live: false,
+        source: 'Offline Demonstration Fallback (weather API unreachable)',
+        fetched_at: new Date().toISOString(),
+        elevation_m: lake.elevation_m,
+        temperature_c: lake.historical_series[lake.historical_series.length - 1]?.temp_c ?? -1.2,
+        precipitation_mm: 0.4,
+        wind_speed_kmh: 12.5,
+        cloud_cover_pct: 24,
+      };
+    }
   },
 
   async getAssessments(region?: string): Promise<RiskAssessmentResult[]> {

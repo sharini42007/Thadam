@@ -146,9 +146,9 @@ export const AnalyticsPage: React.FC = () => {
               <h2 className="text-base font-bold text-white">Glacier Retreat Rate Comparison (Demo m/yr)</h2>
               <div className="mt-4 h-[280px]">
                 <ResponsiveContainer width="100%" height="100%">
-                  <BarChart data={data.glacier_summary}>
+                  <BarChart data={data.glacier_summary} margin={{ bottom: 18 }}>
                     <CartesianGrid stroke="rgba(167,184,200,0.12)" strokeDasharray="3 3" />
-                    <XAxis dataKey="name" stroke="#A7B8C8" fontSize={10} interval={0} angle={-15} textAnchor="end" height={52} />
+                    <XAxis dataKey="name" stroke="#A7B8C8" fontSize={10} interval={0} angle={-18} textAnchor="end" height={64} />
                     <YAxis stroke="#A7B8C8" fontSize={12} />
                     <Tooltip contentStyle={{ backgroundColor: '#0B2438', borderColor: 'rgba(103,232,249,0.3)', borderRadius: 10 }} />
                     <Bar dataKey="retreat_rate_m_yr" name="Retreat (m/yr)" fill="#F59E0B" radius={[8, 8, 0, 0]} />
