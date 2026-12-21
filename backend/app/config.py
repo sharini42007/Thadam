@@ -20,14 +20,20 @@ def _parse_origins(raw: str) -> List[str]:
     return items or ["http://localhost:5173", "http://127.0.0.1:5173"]
 
 
+def _default_db_url() -> str:
+    if os.getenv("DATABASE_URL"):
+        return os.getenv("DATABASE_URL", "sqlite:///./thadam_demo.db")
+    if os.getenv("VERCEL"):
+        return "sqlite:////tmp/thadam_demo.db"
+    return "sqlite:///./thadam_demo.db"
+
+
 @dataclass
 class Settings:
     app_name: str = os.getenv("APP_NAME", "THADAM Glacier Intelligence API")
     app_version: str = os.getenv("APP_VERSION", "1.0.0")
     environment: str = os.getenv("ENVIRONMENT", "development")
-    database_url: str = os.getenv(
-        "DATABASE_URL", "sqlite:///./thadam_demo.db"
-    )
+    database_url: str = field(default_factory=_default_db_url)
     cors_origins: List[str] = field(
         default_factory=lambda: _parse_origins(
             os.getenv(
