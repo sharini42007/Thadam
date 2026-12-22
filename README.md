@@ -1,73 +1,182 @@
-# THADAM — Glacier Disaster Intelligence & Emergency Response Platform
+# 🏔️ THADAM
+### Advanced Strategic Tracking & Resilient Glacier Disaster Intelligence and Emergency Response Platform
 
-> **"Monitor Glaciers. Predict Risks. Protect Communities."**
+<p align="center">
 
-**Full Title:** Advanced Strategic Tracking & Resilient Glacier Disaster Intelligence and Emergency Response Platform  
-**Track:** Track 04 – Environmental Innovation  
-**Team:** Team Elevate — Chennai Institute of Technology, Chennai, Tamil Nadu, India  
-**Team Members:** Kayalvizhi J • Yashaswini M • Aarthi L • Harini S
+**Monitor Glaciers. Predict Risks. Protect Communities.**
 
----
+An integrated ClimateTech platform for glacier monitoring, GLOF risk assessment, community vulnerability analysis, evacuation planning, and emergency response coordination.
 
-## Live Links & Repository
+</p>
 
-- **GitHub Repository:** `https://github.com/sharini42007/THADAM-Glacier-Intelligence`
-- **Frontend Deployment (Vercel):** _To be updated after live deployment verification_
-- **Backend API (Render):** _To be updated after live deployment verification_
-- **API Docs (Swagger):** `<BACKEND_URL>/docs`
+<p align="center">
 
----
+![Track](https://img.shields.io/badge/Track-04%20Environmental%20Innovation-16865A?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-ClimateTech-2E7D32?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Prototype-DAA520?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-## Problem Statement
-
-Warming trends across the Himalayas are accelerating glacier retreat and expanding moraine-dammed proglacial lakes, increasing potential Glacial Lake Outburst Flood (GLOF) hazards for narrow downstream valleys. Environmental observations, risk heuristics, community exposure maps, evacuation paths, and emergency coordination records are frequently fragmented across disconnected tools.
-
-## Proposed Solution
-
-**THADAM** unifies cryosphere observation, transparent GLOF risk assessment, geospatial vulnerability analysis, simulated evacuation route exploration, alert workflows, and response coordination inside one responsive ClimateTech platform — complete with an interactive **3D Himalayan Glacier Explorer** and **OpenStreetMap GIS workspace**.
+</p>
 
 ---
 
-## Six Intelligence Modules
+## 🌍 About THADAM
 
-| # | Module | Purpose |
-|---|--------|---------|
-| 01 | **THADAM Watch** | Interactive glacier boundary, lake polygon, drainage, terrain tile layers, historical slider, and optional live Open-Meteo basin weather. |
-| 02 | **THADAM Predict** | Transparent, configurable rule-based **prototype** GLOF risk model with factor breakdown, explanation, and recommended monitoring actions. |
-| 03 | **THADAM Impact** | Downstream community vulnerability mapping covering settlements, roads, bridges, schools, hospitals, and elevated shelters. |
-| 04 | **THADAM Route** | Simulated evacuation corridor planner comparing primary ridge paths vs. valley-bypass alternatives, elevation gain, and hazard crossings. |
-| 05 | **THADAM Connect** | Emergency alert creation, severity filtering, acknowledgement status, and stakeholder communication history (simulated). |
-| 06 | **THADAM Rescue** | Response team readiness tracking, resource requirements, and interactive task progression (`Pending` → `In Progress` → `Completed`). |
+Climate change is accelerating glacier retreat across the Himalayas, contributing to the expansion of glacial lakes and increasing the potential threat of **Glacial Lake Outburst Floods (GLOFs)**.
 
-Plus a public **Landing Page** with an interactive 3D Himalayan scene, **Overview Dashboard**, **Data & Analytics** (Recharts + CSV export), and **Settings & Diagnostics**.
+THADAM brings critical environmental intelligence and emergency response workflows together in one unified platform.
 
----
+It combines interactive glacier visualization, transparent risk assessment, geospatial vulnerability mapping, evacuation route exploration, emergency alert workflows, and rescue coordination.
 
-## Real vs. Demonstration Data Notice
+Our goal is to make complex glacier-related hazard information easier to explore, understand, and act upon.
 
-THADAM maintains strict scientific and operational transparency:
+## ✨ What Makes THADAM Different?
 
-- **Real External Data:**
-  - **Open-Meteo Public API** (optional live fetch in THADAM Watch for current basin temperature, wind, and precipitation; no key required; falls back gracefully when offline).
-  - **OpenStreetMap / CARTO / OpenTopoMap** interactive basemap tiles.
-- **Demonstration / Prototype Data:**
-  - Glacier boundaries, proglacial lake areas/volumes, historical time-series, rule-based GLOF risk scores, settlement populations, simulated evacuation routes, emergency alerts, and rescue coordination tasks.
-  - This prototype **does not** claim scientifically validated GLOF prediction, live satellite imagery ingestion, or real-world emergency dispatch.
+- 🏔️ **Interactive 3D Glacier Explorer** – Explore a visual representation of Himalayan glacier terrain.
+- 📡 **Glacier Intelligence** – Visualize glacier boundaries, glacial lakes, drainage networks, and terrain layers.
+- ⚠️ **Transparent Risk Assessment** – Understand GLOF risk factors through an explainable, configurable prototype model.
+- 🗺️ **Geospatial Intelligence** – Identify potentially vulnerable communities and critical infrastructure.
+- 🧭 **Evacuation Planning** – Explore alternative evacuation corridors and compare route characteristics.
+- 🚨 **Emergency Coordination** – Manage simulated alerts, response teams, resources, and rescue tasks.
 
 ---
 
-## Technology Stack
+## 🧠 Six Intelligence Modules
 
-- **Frontend:** React 18, Vite, TypeScript, Tailwind CSS, React Router, Framer Motion, Lucide React
-- **3D Visualization:** Three.js, React Three Fiber, Drei
-- **Maps & GIS:** Leaflet, OpenStreetMap, OpenTopoMap, GeoJSON, Turf.js
-- **Charts:** Recharts
-- **Backend:** Python 3.11, FastAPI, Pydantic v2, SQLAlchemy 2.x, Pandas, NumPy, Requests
-- **Database:** PostgreSQL / PostGIS (production), SQLite fallback (local demonstration)
+THADAM is structured around six connected modules, each addressing a critical part of glacier disaster preparedness.
+
+| Module | Name | Key Capabilities |
+|:---:|---|---|
+| 01 | 🏔️ **THADAM Watch** | Glacier and lake visualization, terrain layers, historical slider, optional live basin weather. |
+| 02 | ⚠️ **THADAM Predict** | Configurable rule-based GLOF risk assessment, factor breakdown, explanations, and monitoring recommendations. |
+| 03 | 🗺️ **THADAM Impact** | Vulnerability mapping of settlements, roads, bridges, schools, hospitals, and shelters. |
+| 04 | 🧭 **THADAM Route** | Simulated evacuation corridor planning, elevation gain, and hazard-crossing comparisons. |
+| 05 | 🚨 **THADAM Connect** | Emergency alert creation, severity filtering, acknowledgements, and communication history. |
+| 06 | 🛟 **THADAM Rescue** | Response team readiness, resource tracking, and rescue task progression. |
+
+### Additional Platform Features
+
+- **Public Landing Page:** Interactive 3D Himalayan visual experience.
+- **Overview Dashboard:** Centralized view of platform modules and demonstration indicators.
+- **Data & Analytics:** Interactive charts, insights, and CSV export.
+- **Settings & Diagnostics:** Application configuration and system status information.
 
 ---
 
-## Local Setup & Installation
+## 🏔️ Explore the Platform
+
+<p align="center">
+
+**THADAM — From Environmental Observation to Emergency Preparedness**
+
+</p>
+
+| Watch | Predict | Impact |
+|---|---|---|
+| Observe glacier and lake features | Explore transparent risk factors | Identify vulnerable locations |
+
+| Route | Connect | Rescue |
+|---|---|---|
+| Compare evacuation corridors | Manage simulated alerts | Coordinate response activities |
+
+> Add screenshots of your actual deployed application here to make the repository more visual. Recommended screenshots: Landing Page, Overview Dashboard, 3D Glacier Explorer, Risk Assessment, GIS Map, and Rescue Dashboard.
+
+---
+
+## 🔬 Real Data vs. Prototype Demonstration Data
+
+THADAM follows a transparent approach to environmental intelligence. It distinguishes externally sourced information from simulated prototype scenarios.
+
+### 🌐 Real External Data Sources
+
+| Source | Usage |
+|---|---|
+| **Open-Meteo API** | Optional live basin temperature, wind, and precipitation data. |
+| **OpenStreetMap** | Interactive geographical basemap. |
+| **CARTO** | Alternative map tile visualization. |
+| **OpenTopoMap** | Terrain-oriented map visualization. |
+
+### 🧪 Demonstration / Prototype Data
+
+The following capabilities currently use demonstration or simulated data:
+
+- Glacier boundaries and glacial lake polygons.
+- Historical glacier and lake time-series.
+- Lake area and volume representations.
+- Rule-based GLOF risk scores.
+- Settlement population and infrastructure exposure.
+- Simulated evacuation routes.
+- Emergency alerts and rescue coordination records.
+
+**Important:** THADAM is a prototype platform. It does not claim scientifically validated GLOF prediction, live satellite imagery ingestion, operational evacuation guidance, or real-world emergency dispatch. Its risk scores and route outputs are intended for demonstration and exploration, not actual disaster-response decisions.
+
+---
+
+## 🛠️ Technology Stack
+
+THADAM combines modern frontend engineering, geospatial technologies, 3D visualization, and Python-based backend services.
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-2026-61DAFB?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-Build-646CFF?logo=vite&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-Development-3178C6?logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss&logoColor=white)
+
+- React 18
+- Vite
+- TypeScript
+- Tailwind CSS
+- React Router
+- Framer Motion
+- Lucide React
+
+### 3D Visualization & GIS
+
+- Three.js
+- React Three Fiber
+- Drei
+- Leaflet
+- OpenStreetMap
+- OpenTopoMap
+- GeoJSON
+- Turf.js
+
+### Charts & Analytics
+
+- Recharts
+- CSV Export
+
+### Backend & Database
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white)
+
+- Python 3.11
+- FastAPI
+- Pydantic v2
+- SQLAlchemy 2.x
+- Pandas
+- NumPy
+- Requests
+- PostgreSQL / PostGIS
+- SQLite fallback for local demonstrations
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run THADAM locally.
+
+### Prerequisites
+
+Ensure the following tools are installed:
+
+- Python 3.11+
+- Node.js and npm
+- Git
+- PostgreSQL (optional for local demonstration)
 
 ### 1. Clone the Repository
 
@@ -76,92 +185,188 @@ git clone https://github.com/sharini42007/THADAM-Glacier-Intelligence.git
 cd THADAM-Glacier-Intelligence
 ```
 
-### 2. Backend Setup (FastAPI)
+### 2. Start the Backend
 
 ```bash
 cd backend
+
 python -m venv .venv
-# Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate
+```
+
+**Activate the virtual environment**
+
+Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+macOS / Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+**Install dependencies and configure the environment**
+
+```bash
 pip install -r requirements.txt
-cp .env.example .env
+```
+
+Copy `.env.example` to `.env`, then configure the required environment variables.
+
+**Run the FastAPI server**
+
+```bash
 uvicorn app.main:app --reload --port 8000
 ```
 
-- Health check: `http://localhost:8000/api/health`
-- Interactive Swagger docs: `http://localhost:8000/docs`
-- SQLite database (`thadam_demo.db`) is automatically initialized and seeded on first startup.
+Backend endpoints:
 
-### 3. Frontend Setup (React + Vite)
+- Health Check: `http://localhost:8000/api/health`
+- Swagger API Documentation: `http://localhost:8000/docs`
+
+The SQLite demonstration database is initialized and seeded on first startup, as configured by the application.
+
+### 3. Start the Frontend
+
+Open a new terminal:
 
 ```bash
 cd frontend
 npm install
-cp .env.example .env
+```
+
+Copy `.env.example` to `.env` and configure the frontend environment variables.
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open `http://localhost:5173`. Vite proxies `/api/*` requests directly to `http://localhost:8000`.
+Open:
 
-### 4. Demo Login Credentials (Optional)
+`http://localhost:5173`
 
-In **Dashboard → Settings**, you can test demo coordinator authentication:
-- **Email:** `demo@thadam.org`
-- **Password:** `ThadamDemo2026`
-
-*(For demonstration sessions only. Never reuse demo passwords in production.)*
+The Vite development server proxies `/api/*` requests to the local backend at `http://localhost:8000`, according to the project configuration.
 
 ---
 
-## Running Automated Tests
+## 🧪 Testing & Validation
+
+### Backend API Tests
 
 ```bash
-# Backend API integration tests
 cd backend
 python -m pytest -v tests/test_api.py
+```
 
-# Frontend TypeScript check + production build
+### Frontend TypeScript & Production Build
+
+```bash
 cd frontend
 npm run build
 ```
 
----
-
-## Deployment Guide
-
-### Backend → Render (using `render.yaml`)
-1. Push this repo to GitHub.
-2. Create a new **Blueprint** or **Web Service** on Render pointing to `backend/`.
-3. Set `CORS_ORIGINS` to your Vercel frontend URL and optionally attach a PostgreSQL/PostGIS `DATABASE_URL`.
-4. Verify `https://<your-render-url>/api/health`.
-
-### Frontend → Vercel (using `vercel.json`)
-1. Import `THADAM-Glacier-Intelligence` on Vercel.
-2. Add environment variable: `VITE_API_BASE_URL=https://<your-render-url>`.
-3. Deploy — `vercel.json` builds `frontend/` and enables SPA routing.
+These commands validate the backend test suite and frontend production build.
 
 ---
 
-## System Architecture
+## ☁️ Deployment
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full architecture diagram, database entity overview, API surface, and security checklist.
+THADAM uses a separate frontend and backend deployment architecture.
+
+### Frontend — Vercel
+
+1. Import the GitHub repository into Vercel.
+2. Configure the frontend project with the appropriate build settings.
+3. Set the environment variable:
+
+```env
+VITE_API_BASE_URL=https://your-render-backend-url
+```
+
+4. Deploy the frontend.
+5. Verify the production application and API connectivity.
+
+### Backend — Render
+
+1. Create a Render Web Service or Blueprint using the repository configuration.
+2. Configure the backend root directory as `backend/`.
+3. Set the required environment variables.
+4. Configure `CORS_ORIGINS` with the deployed frontend URL.
+5. Optionally configure a PostgreSQL/PostGIS database.
+6. Verify the backend health endpoint:
+
+```text
+https://your-render-backend-url/api/health
+```
+
+### Live Project Links
+
+| Resource | Link |
+|---|---|
+| GitHub Repository | [THADAM – Source Code](https://github.com/sharini42007/THADAM-Glacier-Intelligence) |
+| Frontend | Add verified Vercel URL |
+| Backend API | Add verified Render URL |
+| Swagger Documentation | `YOUR_BACKEND_URL/docs` |
 
 ---
 
-## Future Enhancements
+## 🏗️ System Architecture
 
-- Connect Copernicus Sentinel-1 SAR / Sentinel-2 optical imagery change-detection pipelines.
-- Replace the conceptual 3D terrain mesh with real SRTM / ALOS 30 m Digital Elevation Models.
-- Integrate ECMWF ERA5 reanalysis datasets and hydrodynamic breach modelling validated with glaciologists.
-- Add GeoPandas / Rasterio backend raster tiles and PostGIS spatial indexing at national scale.
-- Integrate official SMS/CAP emergency alert gateways for authorized agencies.
+THADAM follows a modular architecture connecting the React frontend, FastAPI backend, database layer, external data sources, and visualization components.
+
+**Architecture documentation:** [View System Architecture](https://github.com/sharini42007/Thadam/blob/main/docs/ARCHITECTURE.md)
+
+The architecture documentation covers:
+
+- Application architecture.
+- Database entities and relationships.
+- API endpoints.
+- Data flow between modules.
+- Security considerations.
 
 ---
 
-## Team Elevate — Chennai Institute of Technology
+## 🔮 Future Enhancements
 
-- **Kayalvizhi J**
-- **Yashaswini M**
-- **Aarthi L**
-- **Harini S**
+THADAM is designed with scope for future research and development.
 
-*Track 04 – Environmental Innovation • Chennai, Tamil Nadu, India*
+| Area | Planned Enhancement |
+|---|---|
+| Satellite Intelligence | Copernicus Sentinel-1 SAR and Sentinel-2 optical imagery change detection. |
+| Terrain Modelling | Integration of SRTM / ALOS 30 m Digital Elevation Models. |
+| Climate Analytics | ECMWF ERA5 historical climate datasets. |
+| Scientific Risk Modelling | Hydrodynamic breach modelling and validation with glaciologists. |
+| Geospatial Processing | GeoPandas, Rasterio, and PostGIS spatial indexing. |
+| Emergency Communication | Authorized SMS and Common Alerting Protocol (CAP) integrations. |
+
+---
+
+## 👥 Team Elevate
+
+**Track 04 – Environmental Innovation**
+
+**Chennai Institute of Technology**  
+Chennai, Tamil Nadu, India
+
+| Team Member |
+|---|
+| Kayalvizhi J |
+| Yashaswini M |
+| Aarthi L |
+| Harini S |
+
+---
+
+<p align="center">
+
+### 🌱 Building Technology for a Safer Tomorrow
+
+**THADAM — Monitor Glaciers. Predict Risks. Protect Communities.**
+
+*Environmental Intelligence • Geospatial Innovation • Disaster Preparedness*
+
+</p>
